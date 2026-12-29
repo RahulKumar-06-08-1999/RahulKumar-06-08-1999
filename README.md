@@ -1,6 +1,8 @@
 # Rahul Kumar
 
-I write Python services that work with text and documents. I build REST APIs with FastAPI in Python and Express in Node.js. My projects include a web scraping API for railway data and an AI tool that reads support emails and suggests which team should handle them.
+I write Python services that work with text and documents. I build REST APIs with Django REST Framework and FastAPI in Python, and with Express in Node.js. On learning platforms, I’ve used Celery to keep course enrolments in sync and Redis to speed up reporting.
+
+My generative AI work includes real-time chat with LangGraph and WebSockets. Here you’ll also find a document-processing pipeline, a support-ticket classifier that runs a language model locally, and a web scraping API for railway data.
 
 ## What I build
 
