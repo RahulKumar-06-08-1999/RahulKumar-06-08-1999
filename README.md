@@ -36,7 +36,7 @@
 <p>I work on classification, regression and clustering, including feature selection, tree ensembles and gradient boosting. I compare models with held-out data and look at class-level errors alongside aggregate scores. These public projects show three parts of that work.</p>
 
 <ul>
-<li><strong><a href="https://github.com/RahulKumar-06-08-1999/NLP">NLP text classification</a></strong> — compare TF-IDF, supervised fastText and bidirectional LSTM approaches. <a href="https://github.com/RahulKumar-06-08-1999/NLP/blob/main/lstmfinal.ipynb">Explore the LSTM notebook</a>.</li>
+<li><strong><a href="https://github.com/RahulKumar-06-08-1999/NLP">NLP text classification</a></strong> — compare TF-IDF, supervised fastText and bidirectional LSTM approaches. <a href="https://github.com/RahulKumar-06-08-1999/NLP/blob/main/NLP%20Assignment2.ipynb">Explore the LSTM notebook</a>.</li>
 <li><strong><a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION">Computer vision notebooks</a></strong> — start with a Fashion-MNIST CNN, then explore ResNet50 classification and YOLO detection. <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION/blob/main/Project_CNN_Fashion_MNIST.ipynb">Explore the CNN notebook</a>.</li>
 <li><strong><a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject">FaceNet embeddings</a></strong> — see how a linear SVM uses embeddings from a pretrained TensorFlow graph. The project includes its original examples and overfitting observations. <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject/blob/master/Facenet_Tensorflow-main/classifier.py">Read the classifier</a>.</li>
 </ul>
