@@ -1,12 +1,10 @@
 # Rahul Kumar
 
-**Senior Software Engineer · Python backend engineering & applied AI**
-
-I work as a Senior Software Engineer on an enterprise platform for a client, with responsibilities spanning platform engineering, AI and generative AI. I’m interested in senior Python developer and AI engineer roles where I can build the service around a model as well as the model integration itself.
+I write Python services that work with text and documents. One of my projects reads a support email and uses a local language model to suggest which team should handle it.
 
 ## What I build
 
-| Area | What I can deliver |
+| Area | Examples from my repositories |
 | --- | --- |
 | **Python APIs** | FastAPI endpoints with validated inputs, file handling and responses other applications can consume. |
 | **Applied AI & NLP** | Text classification services, local model inference with Ollama and multi-step conversational workflows with LangGraph. |
