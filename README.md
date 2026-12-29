@@ -1,50 +1,53 @@
-<h1><picture><source media="(max-width: 600px)" srcset="assets/masthead-mobile.png"><img src="assets/masthead.png" width="100%" alt="Rahul Kumar · Field engineering and applied AI"></picture></h1>
+<h1><picture><source media="(max-width: 600px)" srcset="assets/innovation-hub-mobile.png"><img src="assets/innovation-hub.png" width="100%" alt="Rahul Kumar · Innovation Hub · Field engineering and applied AI"></picture></h1>
 
-<p>I take on problems before the answer is clear. I work with the people facing them to decide what needs to change, whether that’s a process, an integration, or something new. I stay until it works in practice.</p>
+<p>I’m <strong>Rahul Kumar</strong>. I take on problems before the answer is clear. I work with the people facing them to decide what needs to change, whether that’s a process, an integration, or something new. I stay until it works in practice.</p>
 
-<h2>Selected work</h2>
+<p><a href="#try-a-live-tool"><strong>Try a live tool</strong></a> &nbsp;·&nbsp; <a href="#trace-an-api-request"><strong>Trace an API request</strong></a> &nbsp;·&nbsp; <a href="#compare-models"><strong>Compare models</strong></a></p>
 
-<p><a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api"><picture><source media="(max-width: 600px)" srcset="assets/ticket-mobile.png"><img src="assets/ticket.png" width="100%" alt="Support ticket triage. A Python API turns an Outlook message into a suggested team and priority."></picture></a></p>
+<h2>Try a live tool</h2>
 
-<details>
-<summary><strong>Inside the ticket classifier</strong></summary>
-<p>A support engineer uploads an Outlook message. The FastAPI service reads its subject and body and asks a local Phi-3 model to suggest a department and priority.</p>
-<p><a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/utils/msg_utils.py">Read the message parser</a> · <a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py">Follow the API request</a></p>
+<p>I built <a href="https://easy-registration.com/"><strong>Easy Registration</strong></a> in Next.js and deployed it on Netlify. Two tasks visitors can finish directly in the browser:</p>
+
+<table>
+<thead><tr><th align="left">Task</th><th align="left">Open the tool</th></tr></thead>
+<tbody>
+<tr><td>Split the tax from an inclusive amount or add it to a base price.</td><td><a href="https://easy-registration.com/tools/gst-calculator">GST calculator</a></td></tr>
+<tr><td>Prepare a custom sale bill.</td><td><a href="https://easy-registration.com/tools/invoice-generator">Invoice generator</a></td></tr>
+</tbody></table>
+
+<p>For an inspectable frontend, see my <a href="https://github.com/RahulKumar-06-08-1999/patna-ac-service-frontend">Next.js local-service site</a>. Its service pages and mobile contact flow come from a static export.</p>
+
+<h2>Trace an API request</h2>
+
+<p>Which team should handle an incoming support email? My <a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api"><strong>FastAPI ticket classifier</strong></a> reads an Outlook message and uses Phi-3 through Ollama to suggest a department and priority.</p>
+
+<p><a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py"><picture><source media="(max-width: 600px)" srcset="assets/request-path-mobile.png"><img src="assets/request-path.png" width="100%" alt="Implementation of POST /process-msg-file. FastAPI accepts an Outlook file, the parser extracts its subject and body, and a local model suggests routing."></picture></a></p>
+
+<details><summary><strong>Send a request on a local setup</strong></summary>
+<p>With the API running at <code>127.0.0.1:8000</code> and its local model configured, replace <code>example.msg</code> with a synthetic test message:</p>
+<pre><code>curl -F "file=@example.msg" http://127.0.0.1:8000/process-msg-file</code></pre>
+<p><a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/utils/msg_utils.py">Read the message parser</a> · <a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py">Inspect the endpoint</a></p>
 </details>
 
-<p><a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator"><picture><source media="(max-width: 600px)" srcset="assets/document-mobile.png"><img src="assets/document.png" width="100%" alt="Document processing. An Amazon SQS worker takes a résumé file and extracts structured fields."></picture></a></p>
+<table>
+<thead><tr><th align="left">Another task</th><th align="left">Follow it in code</th></tr></thead>
+<tbody>
+<tr><td>Process a résumé after the upload has finished.</td><td><a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py">Amazon SQS worker</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/resumePreprocessing.py">Text extraction</a></td></tr>
+<tr><td>Manage a multi-step chat over a WebSocket.</td><td><a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/graph.py">LangGraph conversation workflow</a></td></tr>
+<tr><td>Serve railway data through an API.</td><td><a href="https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI">FastAPI railway scraper</a></td></tr>
+</tbody></table>
 
-<details>
-<summary><strong>Inside the document pipeline</strong></summary>
-<p>An upload can finish before document processing does. A Python worker picks up the queued job, extracts text from PDF or DOCX, and passes the result through validation.</p>
-<p><a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py">Read the queue consumer</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/resumePreprocessing.py">Inspect text extraction</a></p>
-</details>
+<h2>Compare models</h2>
 
-<h2>Frontend in production</h2>
-
-<p><strong><a href="https://easy-registration.com/">Easy Registration</a></strong> is a live Next.js site I deployed on Netlify for tax and business registration services. Visitors can explore the services, calculate GST or prepare an invoice in the browser. I built these tools in the frontend without a separate application API.</p>
-
-<p><a href="https://easy-registration.com/tools/gst-calculator">Try the GST calculator</a> · <a href="https://easy-registration.com/tools/invoice-generator">Open the invoice generator</a></p>
-
-<details>
-<summary><strong>Another frontend approach · local service business</strong></summary>
-<p>My <a href="https://github.com/RahulKumar-06-08-1999/patna-ac-service-frontend">Patna AC service frontend</a> is a source-code showcase for a different task. A visitor can explore a service and get in touch on mobile. The project uses Next.js static export and Tailwind CSS, with business details maintained in one configuration file.</p>
-</details>
-
-<h2>Machine learning, language and vision</h2>
-
-<p>I work on classification, regression and clustering, including feature selection, tree ensembles and gradient boosting. I compare models with held-out data and look at class-level errors alongside aggregate scores. These public projects show three parts of that work.</p>
+<p>My machine learning work spans classification, regression and clustering. I use held-out data, compare tree ensembles and boosting methods, and inspect class-level errors. Here are three public experiments you can explore.</p>
 
 <ul>
-<li><strong><a href="https://github.com/RahulKumar-06-08-1999/NLP">NLP text classification</a></strong> — compare TF-IDF, supervised fastText and bidirectional LSTM approaches. <a href="https://github.com/RahulKumar-06-08-1999/NLP/blob/main/NLP%20Assignment2.ipynb">Explore the LSTM notebook</a>.</li>
-<li><strong><a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION">Computer vision notebooks</a></strong> — start with a Fashion-MNIST CNN, then explore ResNet50 classification and YOLO detection. <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION/blob/main/Project_CNN_Fashion_MNIST.ipynb">Explore the CNN notebook</a>.</li>
-<li><strong><a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject">FaceNet embeddings</a></strong> — see how a linear SVM uses embeddings from a pretrained TensorFlow graph. The project includes its original examples and overfitting observations. <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject/blob/master/Facenet_Tensorflow-main/classifier.py">Read the classifier</a>.</li>
+<li><strong>Classify text.</strong> Compare TF-IDF, supervised fastText and bidirectional LSTMs in the <a href="https://github.com/RahulKumar-06-08-1999/NLP">NLP notebook collection</a>. <a href="https://github.com/RahulKumar-06-08-1999/NLP/blob/main/NLP%20Assignment2.ipynb">Explore the text classification assignment</a> or inspect the separate <a href="https://github.com/RahulKumar-06-08-1999/Nlp_API">text inference API</a>.</li>
+<li><strong>Classify or locate an object.</strong> Start with the <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION/blob/main/Project_CNN_Fashion_MNIST.ipynb">Fashion-MNIST CNN</a>, then explore ResNet50 and YOLO in the <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION">computer vision notebooks</a>.</li>
+<li><strong>Classify embeddings.</strong> The <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject">FaceNet experiment</a> includes examples and observations about overfitting. <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject/blob/master/Facenet_Tensorflow-main/classifier.py">Inspect the linear SVM</a>.</li>
 </ul>
 
-<h2>Engineering practice</h2>
-
-<p>I write Python services that work with text and documents. I build REST APIs with Django REST Framework, FastAPI and Express on Node.js. I work with Moodle LMS portals and am familiar with Celery for background tasks and Redis for caching.</p>
-
-<p>I generate images with diffusion models and integrate language models through authenticated APIs. My projects include real-time chat with LangGraph and WebSockets, NLP inference and web scraping.</p>
-
-<p><a href="https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI">Railway data scraper</a> · <a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot">Conversational AI</a> · <a href="https://github.com/RahulKumar-06-08-1999/Nlp_API">NLP inference</a></p>
+<details><summary><strong>Engineering practice</strong></summary>
+<p>I write Python services that work with text and documents. I build REST APIs with Django REST Framework and FastAPI in Python, and with Express in Node.js. I work with Moodle LMS portals and am familiar with Celery for background tasks and Redis for caching.</p>
+<p>I generate images with diffusion models and integrate language models through authenticated APIs. My work includes document processing, NLP inference, web scraping and real-time chat with LangGraph and WebSockets.</p>
+</details>
