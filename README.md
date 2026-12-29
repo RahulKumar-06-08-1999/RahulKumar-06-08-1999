@@ -1,12 +1,13 @@
 # Rahul Kumar
 
-I write Python services that work with text and documents. One of my projects reads a support email and uses a local language model to suggest which team should handle it.
+I write Python services that work with text and documents. I build REST APIs with FastAPI in Python and Express in Node.js. My projects include a web scraping API for railway data and an AI tool that reads support emails and suggests which team should handle them.
 
 ## What I build
 
 | Area | Examples from my repositories |
 | --- | --- |
-| **Python APIs** | FastAPI endpoints with validated inputs, file handling and responses other applications can consume. |
+| **Backend REST APIs** | FastAPI endpoints for file processing and Express routes for users, profiles and posts backed by MongoDB. |
+| **Web scraping** | Python scrapers that extract train-status and booking information and expose it through FastAPI endpoints. |
 | **Applied AI & NLP** | Text classification services, local model inference with Ollama and multi-step conversational workflows with LangGraph. |
 | **Document processing** | Python workers that consume Amazon SQS messages and extract text from documents using PDF parsing or Amazon Textract. |
 
@@ -25,6 +26,8 @@ A support engineer receives an Outlook message and needs to decide which team sh
 
 | Project | What you can inspect |
 | --- | --- |
+| [NodeSocial API](https://github.com/RahulKumar-06-08-1999/NodeSocial-API) | An Express backend with separate routes for users, profiles and posts. [See how the routes fit together](https://github.com/RahulKumar-06-08-1999/NodeSocial-API/blob/main/backend/server.js). |
+| [Train status and PNR scraper](https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI) | A FastAPI project for extracting railway data. [Read the train-status scraper](https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI/blob/main/TrainDatascrapping.py) or [inspect the booking-status endpoint](https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI/blob/main/PNR_Status_Scrapping.py). |
 | [Document processing for résumé evaluation](https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator) | An SQS consumer and a document extraction pipeline. [Read the Python worker](https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py). |
 | [Insurance chatbot](https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot) | A FastAPI application that connects a WebSocket conversation to a LangGraph workflow. [Explore the processing graph](https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/graph.py). |
 | [NLP inference API](https://github.com/RahulKumar-06-08-1999/Nlp_API) | A Python prediction endpoint that takes text through validation and sentiment inference. [Inspect the endpoint](https://github.com/RahulKumar-06-08-1999/Nlp_API/blob/master/main.py). |
