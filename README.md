@@ -2,7 +2,7 @@
 
 I write Python services that work with text and documents. I build REST APIs with Django REST Framework and FastAPI in Python, and with Express in Node.js. I work with Moodle LMS portals and am familiar with Celery for background tasks and Redis for caching.
 
-My generative AI work includes real-time chat with LangGraph and WebSockets. Here you’ll also find a document-processing pipeline, a support-ticket classifier that runs a language model locally, and a web scraping API for railway data.
+I generate images with diffusion models and integrate large language models through authenticated APIs. I use those integrations to extract structured data from documents and build real-time chat with LangGraph and WebSockets. Here you’ll also find a document-processing pipeline, a support-ticket classifier that runs a language model locally, and a web scraping API for railway data.
 
 ## What I build
 
