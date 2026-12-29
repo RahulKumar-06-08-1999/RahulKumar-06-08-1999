@@ -1,23 +1,32 @@
 # Rahul Kumar
 
-I build learning tools for the people on both sides of a course, from the learner trying to pick up where they left off to the trainer trying to see who needs help. I work with PHP, Python, data science and the MERN stack. My open-source Moodle work brings together plugin development, interface design and browser-based testing.
+**Senior Software Engineer · Python backend engineering & applied AI**
 
-## Selected open-source work
+I work as a Senior Software Engineer on an enterprise platform for a client, with responsibilities spanning platform engineering, AI and generative AI. I’m interested in senior Python developer and AI engineer roles where I can build the service around a model as well as the model integration itself.
 
-### [xAPI Trail](https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail) · Moodle activity
+## What I build
 
-A course author can upload a single-activity Tin Can package and test it before assigning it. A learner can resume a checkpoint, and a trainer can review completion and export a group’s results. I built the package checker, Moodle-based tracking and reporting workflow, and included a short shift-handover exercise so others can try the whole journey.
+| Area | What I can deliver |
+| --- | --- |
+| **Python APIs** | FastAPI endpoints with validated inputs, file handling and responses other applications can consume. |
+| **Applied AI & NLP** | Text classification services, local model inference with Ollama and multi-step conversational workflows with LangGraph. |
+| **Document processing** | Python workers that consume Amazon SQS messages and extract text from documents using PDF parsing or Amazon Textract. |
 
-[Try the sample course](https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail#try-the-included-course) · [Read the supported xAPI operations](https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail#package-support) · [See the browser tests](https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail/actions/workflows/moodle.yml)
+## Inside one project
 
-### [Taalfolio](https://github.com/RahulKumar-06-08-1999/moodle-theme_marginstudy) · Moodle theme
+A support engineer receives an Outlook message and needs to decide which team should handle it. My ticket classification API takes a `.msg` file, reads its subject and body, and asks a local Phi-3 model to suggest the department and priority.
 
-I built a Boost-based theme for schools and training teams that need a branded public homepage and a practical dashboard for returning learners. Administrators can arrange ten home sections, tune light and dark palettes and review course activity. Learners can reopen a recent course and choose a comfortable reading width.
+<a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/triage-dark.png">
+  <img src="assets/triage-light.png" alt="Ticket classification flow. An Outlook message enters the FastAPI service. Ollama runs Phi-3 locally and returns a suggested department and priority.">
+</picture></a>
 
-[Preview the dark homepage](https://github.com/RahulKumar-06-08-1999/moodle-theme_marginstudy/releases/download/v0.0.1-beta/taalfolio-dark-home.png) · [See the administrator report](https://github.com/RahulKumar-06-08-1999/moodle-theme_marginstudy/releases/download/v0.0.1-beta/taalfolio-admin-report.png) · [Explore the theme tests](https://github.com/RahulKumar-06-08-1999/moodle-theme_marginstudy/actions/workflows/moodle.yml)
+[Read the API implementation](https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py) · [Inspect the message parser](https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/utils/msg_utils.py)
 
-## How I maintain these projects
+## More public work
 
-Both projects are public betas under GPL-3.0-or-later. Their GitHub Actions workflows install Moodle 4.5 and 5.2 on disposable sites and test learner journeys, including upgrades from earlier builds. You can inspect the workflows, download a release or contribute a reproducible example.
-
-Have an idea that would help your school or training team? Tell me what you are trying to do through [xAPI Trail feedback](https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail/issues/new/choose) or [Taalfolio feedback](https://github.com/RahulKumar-06-08-1999/moodle-theme_marginstudy/issues/new/choose).
+| Project | What you can inspect |
+| --- | --- |
+| [Document processing for résumé evaluation](https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator) | An SQS consumer and a document extraction pipeline. [Read the Python worker](https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py). |
+| [Insurance chatbot](https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot) | A FastAPI application that connects a WebSocket conversation to a LangGraph workflow. [Explore the processing graph](https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/graph.py). |
+| [NLP inference API](https://github.com/RahulKumar-06-08-1999/Nlp_API) | A Python prediction endpoint that takes text through validation and sentiment inference. [Inspect the endpoint](https://github.com/RahulKumar-06-08-1999/Nlp_API/blob/master/main.py). |
