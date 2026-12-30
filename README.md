@@ -2,7 +2,7 @@
 
 <p>I’m <strong>Rahul Kumar</strong>. I take on problems before the answer is clear. I work with the people facing them to decide what needs to change, whether that’s a process, an integration, or something new. I stay until it works in practice.</p>
 
-<p><a href="#featured-ai-projects"><strong>Featured AI projects</strong></a> &nbsp;·&nbsp; <a href="#trace-an-api-request">Trace an API request</a> &nbsp;·&nbsp; <a href="#compare-models">Compare models</a> &nbsp;·&nbsp; <a href="#try-a-live-tool">Try a live tool</a></p>
+<p><a href="https://rahulkumar-06-08-1999.github.io/"><strong>Explore my portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="#featured-ai-projects">AI projects</a> &nbsp;·&nbsp; <a href="#trace-an-api-request">Trace an API request</a> &nbsp;·&nbsp; <a href="#compare-models">Compare models</a> &nbsp;·&nbsp; <a href="#moodle-plugins">Moodle plugins</a> &nbsp;·&nbsp; <a href="#try-a-live-tool">Try a live tool</a></p>
 
 <h2>Featured AI projects</h2>
 
@@ -47,6 +47,19 @@
 <li><strong>Classify or locate an object.</strong> Start with the <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION/blob/main/Project_CNN_Fashion_MNIST.ipynb">Fashion-MNIST CNN</a>, then explore ResNet50 and YOLO in the <a href="https://github.com/RahulKumar-06-08-1999/COMPUTER-VISION">computer vision notebooks</a>.</li>
 <li><strong>Classify embeddings.</strong> The <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject">FaceNet experiment</a> includes examples and observations about overfitting. <a href="https://github.com/RahulKumar-06-08-1999/FaceNetProject/blob/master/Facenet_Tensorflow-main/classifier.py">Inspect the linear SVM</a>.</li>
 </ul>
+
+<h2>Moodle plugins</h2>
+
+<p>I created and maintain two open-source Moodle plugins. Try the browser demos with fictional data, then follow the installation guides on your own test site.</p>
+
+<table>
+<thead><tr><th align="left">Project</th><th align="left">Try it in your browser</th><th align="left">Setup</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/RahulKumar-06-08-1999/moodle-mod_xapitrail"><strong>xAPI Trail</strong></a></td><td><a href="https://rahulkumar-06-08-1999.github.io/moodle/xapi-trail/#demo">Filter a training group and export a sample CSV</a></td><td><a href="https://rahulkumar-06-08-1999.github.io/moodle/xapi-trail/#install">Install the activity</a></td></tr>
+<tr><td><a href="https://github.com/RahulKumar-06-08-1999/moodle-theme_taalfolio"><strong>Taalfolio</strong></a></td><td><a href="https://rahulkumar-06-08-1999.github.io/moodle/taalfolio/#demo">Adjust course text, spacing and dark mode</a></td><td><a href="https://rahulkumar-06-08-1999.github.io/moodle/taalfolio/#install">Set up the theme</a></td></tr>
+</tbody></table>
+
+<p>Both projects are in beta. <a href="https://rahulkumar-06-08-1999.github.io/moodle/">View compatibility and review status</a> · <a href="https://rahulkumar-06-08-1999.github.io/moodle/#roadmap">Explore the roadmap</a></p>
 
 <h2>Try a live tool</h2>
 
