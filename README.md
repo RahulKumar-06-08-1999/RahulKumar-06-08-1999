@@ -24,13 +24,19 @@
 <p><a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/utils/msg_utils.py">Read the message parser</a> · <a href="https://github.com/RahulKumar-06-08-1999/ticket-classification-api/blob/main/ticketClassification/main.py">Inspect the endpoint</a></p>
 </details>
 
-<table>
-<thead><tr><th align="left">Another task</th><th align="left">Follow it in code</th></tr></thead>
-<tbody>
-<tr><td>Process a résumé after the upload has finished.</td><td><a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py">Amazon SQS worker</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/resumePreprocessing.py">Text extraction</a></td></tr>
-<tr><td>Manage a multi-step chat over a WebSocket.</td><td><a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/graph.py">LangGraph conversation workflow</a></td></tr>
-<tr><td>Serve railway data through an API.</td><td><a href="https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI">FastAPI railway scraper</a></td></tr>
-</tbody></table>
+<h2>Inside three projects</h2>
+
+<h3>Résumé evaluation across a queue boundary</h3>
+<p>How do you score a scanned résumé against a job description when the upload request has already ended? A worker reads the candidate and job details from Amazon SQS. It extracts text directly from digital PDFs and Word files, and sends scanned PDFs to Amazon Textract for OCR. The evaluation step asks an OpenAI model for a score and justification across criteria such as skills alignment and relevant experience. The worker sends the structured result to an output queue so the next service can consume it.</p>
+<p><a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/sqs_handler.py">Receive the job</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/resumePreprocessing.py">Choose the extraction path</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/openai_handler.py">Inspect the evaluation fields</a> · <a href="https://github.com/RahulKumar-06-08-1999/resume-ai-evaluator/blob/main/cvProcessingUsingOpenai/candidate_processor.py">Publish the result</a></p>
+
+<h3>A chat that can look up an insurance premium</h3>
+<p>A premium question can take several turns to answer. The WebSocket handler assigns a thread ID to each connection. LangGraph keeps the conversation state and routes between the model and a Python lookup tool. When the model calls the tool, it filters the premium data using inputs such as age and coverage option, then returns the result to the model for the reply. The lookup is a good place to see which decisions belong to Python and which belong to the model.</p>
+<p><a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/websocket.py">Follow a WebSocket message</a> · <a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/graph.py">Trace the model and tool loop</a> · <a href="https://github.com/RahulKumar-06-08-1999/Medical-Insurance-Chatbot/blob/main/medicalChatbot/medicalChatbot/chatbot/tools.py">Inspect the premium lookup</a></p>
+
+<h3>Railway status from two kinds of web page</h3>
+<p>A train-running-status request and a passenger booking enquiry need different extraction paths. The train endpoint fetches an HTML page with Requests and parses it with Beautiful Soup. The PNR endpoint opens the page in a browser, then reads the passenger-status table after it renders. Both expose the result through FastAPI as JSON. Together they show how I turn data built for a screen into data another application can use.</p>
+<p><a href="https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI/blob/main/TrainDatascrapping.py">Trace the train-status endpoint</a> · <a href="https://github.com/RahulKumar-06-08-1999/Train-Status-and-PNR-Scraper-FastAPI/blob/main/PNR_Status_Scrapping.py">Read the PNR and passenger-status parser</a></p>
 
 <h2>Compare models</h2>
 
